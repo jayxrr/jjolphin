@@ -68,9 +68,14 @@
 
 <section class="ask-box">
   <h2 class="ask-heading">ask me something</h2>
-  <textarea id="ask-input" placeholder="say something..." maxlength="1000"></textarea>
-  <button id="ask-submit">send</button>
-  <p id="ask-status"></p>
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="f0789aa3-55f0-4989-81d1-066880063e3c">
+    <input type="hidden" name="subject" value="new ask on jjolphin.com">
+    <input type="hidden" name="redirect" value="https://jjolphin.com/thanks.html">
+    <input type="checkbox" name="botcheck" style="display:none">
+    <textarea id="ask-input" name="message" placeholder="say something..." maxlength="1000" required></textarea>
+    <button type="submit" id="ask-submit">send</button>
+  </form>
 </section>
 
 <section class="ask-feed" id="ask-feed"></section>
